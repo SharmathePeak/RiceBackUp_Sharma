@@ -1,0 +1,86 @@
+{
+    "appearance": {
+        "anim": {
+            "durations": {
+                "scale": 0.8415081122748629
+            }
+        },
+        "font": {
+            "size": {
+                "scale": 0.9
+            }
+        },
+        "padding": {
+            "scale": 0.9739250684306568
+        },
+        "rounding": {
+            "scale": 1
+        },
+        "spacing": {
+            "scale": 0.8713151992092457
+        },
+        "transparency": {
+            "base": 0.5520789858096828,
+            "enabled": true,
+            "layers": 0.3001356427378965
+        }
+    },
+    "bar": {
+        "activeWindow": {
+            "compact": true
+        },
+        "clock": {
+            "background": false,
+            "showDate": true
+        },
+        "popouts": {
+            "activeWindow": true,
+            "statusIcons": true,
+            "tray": true
+        },
+        "status": {
+            "showAudio": false,
+            "showKbLayout": false,
+            "showMicrophone": false
+        },
+        "workspaces": {
+            "maxWindowIcons": 6,
+            "occupiedBg": false,
+            "showWindows": true
+        }
+    },
+    "dashboard": {
+        "dragThreshold": 100,
+        "enabled": true,
+        "mediaUpdateInterval": 1000,
+        "resourceUpdateInterval": 5000,
+        "showOnHover": true,
+        "showPerformance": true,
+        "showWeather": false
+    },
+    "launcher": {
+        "enableDangerousActions": true,
+        "showOnHover": true,
+        "useFuzzy": {
+            "actions": true,
+            "apps": true,
+            "schemes": true,
+            "variants": true,
+            "wallpapers": true
+        },
+        "vimKeybinds": true
+    },
+    "notifs": {
+        "openExpanded": true
+    },
+    "utilities": {
+        "toasts": {
+            "fullscreen": "all",
+            "nowPlaying": true
+        },
+        "vpn": {
+            "provider": [
+            ]
+        }
+    }
+}
